@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title id="pageTitle">Jose Ignacio Fuentes | Full Stack Developer</title>
+    <meta id="metaDescription" name="description" content="Full Stack Developer specialized in Backend, Cloud and scalable solutions.">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">JIF.DEV</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tech" data-i18n="nav.tech">Technologies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications" data-i18n="nav.certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+                    <li class="nav-item">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-light" data-i18n-aria-label="aria.themeToggle" aria-label="Toggle theme">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                    </li>
+                    <li class="nav-item ms-2">
+                        <button id="languageToggle" class="btn btn-sm btn-outline-light" data-i18n-aria-label="aria.languageToggle" aria-label="Change language">ES</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <div class="hero-badge" data-i18n-html="hero.badge">
+                            <i class="bi bi-code-slash me-2"></i>Available for opportunities
+                        </div>
+                        <h1 class="hero-title" data-i18n-html="hero.title">
+                            Hi, I'm <span class="gradient-text">Jose Ignacio</span><br>
+                            Full Stack Developer
+                        </h1>
+                        <p class="hero-subtitle" data-i18n="hero.subtitle">
+                            Building reliable APIs, automation tools, and production-ready solutions with focus on Backend, Cloud, and scalable architectures.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary-custom" data-i18n-html="hero.cta.contact">
+                                <i class="bi bi-send me-2"></i>Get in Touch
+                            </a>
+                            <a href="#tech" class="btn btn-outline-custom" data-i18n-html="hero.cta.skills">
+                                <i class="bi bi-code-square me-2"></i>View Skills
+                            </a>
+                            <a href="assets/pdf/cv.pdf" class="btn btn-outline-custom" target="_blank" rel="noopener noreferrer" data-i18n-html="hero.cta.cv">
+                                <i class="bi bi-file-earmark-arrow-down me-2"></i>Download CV
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image-container">
+                        <img src="assets/img/portafolio.png" class="hero-img" data-i18n-alt="hero.imageAlt" alt="Portfolio preview">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="about.label">About Me</span>
+                <h2 class="section-title" data-i18n-html="about.title">Turning Complex Challenges into <span class="text-gradient">Elegant Solutions</span></h2>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about.p1">
+                        I'm a Full Stack Developer with a strong focus on backend development, cloud services, and scalable architectures.
+                    </p>
+                    <p data-i18n="about.p2">
+                        I have experience designing and building APIs, integrating monitoring and observability platforms, and automating processes for enterprise environments. I enjoy working with complex systems, optimizing performance, and turning technical challenges into reliable solutions.
+                    </p>
+                    <p data-i18n="about.p3">
+                        My background allows me to work closely with infrastructure, networking, and security teams, which helps me deliver solutions that are not only functional, but also robust and production-ready.
+                    </p>
+                    <p data-i18n-html="about.location">
+                        <img src="assets/img/chile.png" width="24" data-i18n-alt="about.flagAlt" alt="Chile flag" class="me-2">
+                        Based in Chile, working with teams worldwide.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="assets/img/bobby.png" class="about-img" data-i18n-alt="about.imageAlt" alt="Bobby">
+                    <p class="text-center mt-3 fst-italic text-muted" data-i18n="about.quote">"Trust in my dog Bobby"</p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <div class="stat-number">3+</div>
+                    <div class="stat-label" data-i18n="stats.years">Years Experience</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-number">7+</div>
+                    <div class="stat-label" data-i18n="stats.certifications">Certifications</div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label" data-i18n="stats.satisfaction">Client Satisfaction</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNOLOGIES -->
+    <section id="tech" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="tech.label">Tech Stack</span>
+                <h2 class="section-title" data-i18n-html="tech.title">Technologies & <span class="text-gradient">Tools</span></h2>
+                <p class="section-description" data-i18n="tech.description">
+                    Technologies and tools I use to build scalable, reliable and production-ready solutions.
+                </p>
+            </div>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">&#128187;</div>
+                    <h5 class="tech-title" data-i18n="tech.backend.title">Backend</h5>
+                    <ul class="tech-list">
+                        <li>
+                            <img src="assets/img/python.png" alt="Python">
+                            Python (Flask, Django)
+                        </li>
+                        <li data-i18n-html="tech.backend.go">
+                            <img src="assets/img/go.png" alt="Go">Go (REST APIs)
+                        </li>
+                        <li>
+                            <img src="assets/img/java.png" alt="Java">
+                            Java (Spring Boot)
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">&#127912;</div>
+                    <h5 class="tech-title" data-i18n="tech.frontend.title">Frontend</h5>
+                    <ul class="tech-list">
+                        <li>
+                            <img src="assets/img/js.png" alt="JavaScript">
+                            JavaScript (ES6+)
+                        </li>
+                        <li data-i18n-html="tech.frontend.html">
+                            <img src="assets/img/html5.png" alt="HTML">HTML5 / Semantic
+                        </li>
+                        <li>
+                            <img src="assets/img/css3.png" alt="CSS">
+                            CSS3 / Bootstrap
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">&#128451;</div>
+                    <h5 class="tech-title" data-i18n="tech.databases.title">Databases</h5>
+                    <ul class="tech-list">
+                        <li>
+                            <img src="assets/img/mysql.png" alt="MySQL">
+                            MySQL / MariaDB
+                        </li>
+                        <li>
+                            <img src="assets/img/mongodb.png" alt="MongoDB">
+                            MongoDB
+                        </li>
+                        <li>
+                            <img src="assets/img/postgre.png" alt="PostgreSQL">
+                            PostgreSQL
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-icon">&#9729;</div>
+                    <h5 class="tech-title" data-i18n="tech.cloud.title">Cloud & Monitoring</h5>
+                    <ul class="tech-list">
+                        <li>
+                            <img src="assets/img/aws.png" alt="AWS">
+                            Amazon Web Services
+                        </li>
+                        <li>
+                            <img src="assets/img/grafana.png" alt="Grafana">
+                            Grafana Stack
+                        </li>
+                        <li data-i18n-html="tech.cloud.zabbix">
+                            <img src="assets/img/zabbix_logo.png" alt="Zabbix">Zabbix Monitoring
+                        </li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">&#9881;</div>
+                    <h5 class="tech-title" data-i18n="tech.devops.title">DevOps & Automation</h5>
+                    <ul class="tech-list">
+                        <li>
+                            <img src="assets/img/ansible.png" alt="Ansible">
+                            Ansible
+                        </li>
+                        <li>
+                            <img src="assets/img/linux.png" alt="Linux">
+                            Linux
+                        </li>
+                        <li data-i18n-html="tech.devops.bash">
+                            <img src="assets/img/bash.png" alt="Bash">Bash Scripting
+                        </li>
+                    </ul>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">&#128274;</div>
+                    <h5 class="tech-title" data-i18n="tech.security.title">Cybersecurity</h5>
+                    <ul class="tech-list">
+                        <li>
+                            <img src="assets/img/burpsuite.png" alt="BurpSuite">
+                            Burp Suite
+                        </li>
+                        <li>
+                            <img src="assets/img/sqlmap.png" alt="SQLMap">
+                            SQLMap
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="certifications.label">Achievements</span>
+                <h2 class="section-title" data-i18n-html="certifications.title">Certifications & <span class="text-gradient">Badges</span></h2>
+                <p class="section-description" data-i18n="certifications.description">
+                    Professional certifications that validate my expertise in software development, cloud computing, and modern technologies.
+                </p>
+            </div>
+
+            <div class="badges-grid">
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="c576890a-0257-42f3-981f-bcc192832ecb"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="f70cb7b0-3f2f-46c3-ae5b-681e7d0f8f79"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="9ee06764-d625-4ae7-ab04-c3fb55465f58"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="c06a0fe3-2ebf-40f1-9cf5-e8df3b01c4d4"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="e71c6d91-8bf0-49ba-9a61-49b9942c0a8f"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="eab8505c-79cf-4952-bba3-0aa33693b1f2"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+                <div class="badge-card">
+                    <div data-iframe-width="150" data-iframe-height="270"
+                        data-share-badge-id="6f92971a-9ac0-4296-891c-b85e3008673d"
+                        data-share-badge-host="https://www.credly.com"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="contact.label">Get in Touch</span>
+                <h2 class="section-title" data-i18n-html="contact.title">Let's Build Something <span class="text-gradient">Amazing</span></h2>
+                <p class="section-description" data-i18n="contact.description">
+                    Have a project in mind or want to collaborate? I'd love to hear from you.
+                </p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="bi bi-envelope-fill contact-icon"></i>
+                        <div>
+                            <h6 class="mb-1 text-center" data-i18n="contact.email">Email</h6>
+                            <p class="mb-0 text-center">jose.fuentes.o@outlook.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="bi bi-clock-fill contact-icon"></i>
+                        <div>
+                            <h6 class="mb-1" data-i18n="contact.responseTime">Response Time</h6>
+                            <p class="mb-0" data-i18n="contact.responseValue">Within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form" action="https://formspree.io/f/xykggpro" method="POST">
+                    <div class="form-group">
+                        <label class="form-label" data-i18n="form.nameLabel">Name</label>
+                        <input type="text" name="name" class="form-control" data-i18n-placeholder="form.namePlaceholder" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" data-i18n="form.emailLabel">Email</label>
+                        <input type="email" name="email" class="form-control" data-i18n-placeholder="form.emailPlaceholder" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" data-i18n="form.messageLabel">Message</label>
+                        <textarea name="message" class="form-control" data-i18n-placeholder="form.messagePlaceholder" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+
+                    <div id="form-status" class="mt-3 text-center"></div>
+                    <input type="text" name="_gotcha" style="display:none">
+
+                    <button type="submit" class="submit-btn" data-i18n-html="form.submit">
+                        <i class="bi bi-send me-2"></i>Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://github.com/josefuentes54" target="_blank" class="social-link">
+                    <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/jose-ignacio-fuos/" target="_blank" class="social-link">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://wa.me/56946150285" target="_blank" class="social-link">
+                    <i class="bi bi-whatsapp"></i>
+                </a>
+            </div>
+
+            <p class="mb-2" data-i18n="footer.copy">&copy; 2025 Jose Ignacio Fuentes. All rights reserved.</p>
+            <p data-i18n-html="footer.made">Made with <i class="bi bi-heart-fill"></i> and lots of coffee</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Credly Badges -->
+    <script src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
