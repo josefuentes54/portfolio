@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title id="pageTitle">Jose Ignacio Fuentes | Full Stack Developer</title>
-    <meta id="metaDescription" name="description" content="Full Stack Developer specialized in Backend, Cloud and scalable solutions.">
+    <title id="pageTitle">Jose Ignacio Fuentes | AI automation for operations</title>
+    <meta id="metaDescription" name="description" content="I automate the monitoring of a telecom network with Python and Zabbix 7, and build AI-powered tools: RAG agents, Claude API applications and Claude Code + MCP workflows.">
 
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -30,6 +30,7 @@
                 <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="#tech" data-i18n="nav.tech">Technologies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link" href="#certifications" data-i18n="nav.certifications">Certifications</a></li>
                     <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
                     <li class="nav-item">
@@ -56,10 +57,10 @@
                         </div>
                         <h1 class="hero-title" data-i18n-html="hero.title">
                             Hi, I'm <span class="gradient-text">Jose Ignacio</span><br>
-                            Full Stack Developer
+                            AI automation for operations
                         </h1>
                         <p class="hero-subtitle" data-i18n="hero.subtitle">
-                            Building reliable APIs, automation tools, and production-ready solutions with focus on Backend, Cloud, and scalable architectures.
+                            I automate the monitoring of a telecom network with Python and Zabbix 7, and build AI-powered tools: RAG agents, Claude API applications and Claude Code + MCP workflows.
                         </p>
                         <div class="hero-buttons">
                             <a href="#contact" class="btn btn-primary-custom" data-i18n-html="hero.cta.contact">
@@ -94,37 +95,26 @@
             <div class="about-content">
                 <div class="about-text">
                     <p data-i18n="about.p1">
-                        I'm a Full Stack Developer with a strong focus on backend development, cloud services, and scalable architectures.
-                    </p>
-                    <p data-i18n="about.p2">
-                        I have experience designing and building APIs, integrating monitoring and observability platforms, and automating processes for enterprise environments. I enjoy working with complex systems, optimizing performance, and turning technical challenges into reliable solutions.
-                    </p>
-                    <p data-i18n="about.p3">
-                        My background allows me to work closely with infrastructure, networking, and security teams, which helps me deliver solutions that are not only functional, but also robust and production-ready.
+                        I'm a Programmer Analyst with 4+ years in software development, automation and observability. At AVALNET (NQS project) I keep the automated inventory and discovery of a Zabbix 7 platform with about 40,000 hosts running in production, and I designed a root-cause analysis pipeline over the network topology in Neo4j. Outside work I build LLM-powered applications and RAG agents. Zabbix 7.0 Certified Specialist. English B2–C1.
                     </p>
                     <p data-i18n-html="about.location">
                         <img src="assets/img/chile.png" width="24" data-i18n-alt="about.flagAlt" alt="Chile flag" class="me-2">
-                        Based in Chile, working with teams worldwide.
+                        Based in Viña del Mar, Chile
                     </p>
                 </div>
                 <div class="about-image">
                     <img src="assets/img/bobby.png" class="about-img" data-i18n-alt="about.imageAlt" alt="Bobby">
-                    <p class="text-center mt-3 fst-italic text-muted" data-i18n="about.quote">"Trust in my dog Bobby"</p>
                 </div>
             </div>
 
             <div class="stats-grid">
                 <div class="stat-card reveal">
-                    <div class="stat-number">3+</div>
+                    <div class="stat-number">4+</div>
                     <div class="stat-label" data-i18n="stats.years">Years Experience</div>
                 </div>
                 <div class="stat-card reveal">
                     <div class="stat-number">7+</div>
                     <div class="stat-label" data-i18n="stats.certifications">Certifications</div>
-                </div>
-                <div class="stat-card reveal">
-                    <div class="stat-number">100%</div>
-                    <div class="stat-label" data-i18n="stats.satisfaction">Client Satisfaction</div>
                 </div>
             </div>
         </div>
@@ -143,108 +133,122 @@
 
             <div class="tech-grid">
                 <div class="tech-card">
+                    <div class="tech-icon">&#129302;</div>
+                    <h3 class="tech-title" data-i18n="tech.ai.title">AI & Automation</h3>
+                    <ul class="tech-list">
+                        <li><i class="bi bi-stars" aria-hidden="true"></i>Claude API</li>
+                        <li><i class="bi bi-terminal" aria-hidden="true"></i>Claude Code</li>
+                        <li><i class="bi bi-plug" aria-hidden="true"></i>MCP</li>
+                        <li><i class="bi bi-diagram-3" aria-hidden="true"></i>n8n</li>
+                        <li><i class="bi bi-search" aria-hidden="true"></i>RAG</li>
+                    </ul>
+                </div>
+
+                <div class="tech-card">
                     <div class="tech-icon">&#128187;</div>
-                    <h5 class="tech-title" data-i18n="tech.backend.title">Backend</h5>
+                    <h3 class="tech-title" data-i18n="tech.backend.title">Backend</h3>
                     <ul class="tech-list">
-                        <li>
-                            <img src="assets/img/python.png" alt="Python">
-                            Python (Flask, Django)
-                        </li>
-                        <li data-i18n-html="tech.backend.go">
-                            <img src="assets/img/go.png" alt="Go">Go (REST APIs)
-                        </li>
-                        <li>
-                            <img src="assets/img/java.png" alt="Java">
-                            Java (Spring Boot)
-                        </li>
+                        <li><img src="assets/img/python.png" alt="">Python (FastAPI)</li>
+                        <li><img src="assets/img/go.png" alt="">Go (Gin, GORM)</li>
+                        <li><i class="bi bi-hexagon" aria-hidden="true"></i>Node.js</li>
+                        <li><img src="assets/img/java.png" alt="">Java (Spring Boot)</li>
                     </ul>
                 </div>
 
                 <div class="tech-card">
-                    <div class="tech-icon">&#127912;</div>
-                    <h5 class="tech-title" data-i18n="tech.frontend.title">Frontend</h5>
+                    <div class="tech-icon">&#128200;</div>
+                    <h3 class="tech-title" data-i18n="tech.observability.title">Observability & Networking</h3>
                     <ul class="tech-list">
-                        <li>
-                            <img src="assets/img/js.png" alt="JavaScript">
-                            JavaScript (ES6+)
-                        </li>
-                        <li data-i18n-html="tech.frontend.html">
-                            <img src="assets/img/html5.png" alt="HTML">HTML5 / Semantic
-                        </li>
-                        <li>
-                            <img src="assets/img/css3.png" alt="CSS">
-                            CSS3 / Bootstrap
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="tech-card">
-                    <div class="tech-icon">&#128451;</div>
-                    <h5 class="tech-title" data-i18n="tech.databases.title">Databases</h5>
-                    <ul class="tech-list">
-                        <li>
-                            <img src="assets/img/mysql.png" alt="MySQL">
-                            MySQL / MariaDB
-                        </li>
-                        <li>
-                            <img src="assets/img/mongodb.png" alt="MongoDB">
-                            MongoDB
-                        </li>
-                        <li>
-                            <img src="assets/img/postgre.png" alt="PostgreSQL">
-                            PostgreSQL
-                        </li>
+                        <li><img src="assets/img/Zabbix_logo.png" alt="">Zabbix 7</li>
+                        <li><img src="assets/img/grafana.png" alt="">Grafana</li>
+                        <li><i class="bi bi-router" aria-hidden="true"></i>SNMP</li>
+                        <li><i class="bi bi-share" aria-hidden="true"></i>Neo4j</li>
+                        <li><i class="bi bi-shield-check" aria-hidden="true"></i>Wazuh</li>
                     </ul>
                 </div>
 
                 <div class="tech-card">
                     <div class="tech-icon">&#9729;</div>
-                    <h5 class="tech-title" data-i18n="tech.cloud.title">Cloud & Monitoring</h5>
+                    <h3 class="tech-title" data-i18n="tech.cloud.title">Cloud & Infrastructure</h3>
                     <ul class="tech-list">
-                        <li>
-                            <img src="assets/img/aws.png" alt="AWS">
-                            Amazon Web Services
-                        </li>
-                        <li>
-                            <img src="assets/img/grafana.png" alt="Grafana">
-                            Grafana Stack
-                        </li>
-                        <li data-i18n-html="tech.cloud.zabbix">
-                            <img src="assets/img/zabbix_logo.png" alt="Zabbix">Zabbix Monitoring
-                        </li>
+                        <li><img src="assets/img/aws.png" alt="">AWS</li>
+                        <li><img src="assets/img/linux.png" alt="">Linux (Ubuntu Server)</li>
+                        <li><i class="bi bi-hdd-rack" aria-hidden="true"></i>Nginx</li>
+                        <li><i class="bi bi-box-seam" aria-hidden="true"></i>Docker</li>
+                        <li><img src="assets/img/ansible.png" alt="">Ansible</li>
                     </ul>
                 </div>
+
                 <div class="tech-card">
-                    <div class="tech-icon">&#9881;</div>
-                    <h5 class="tech-title" data-i18n="tech.devops.title">DevOps & Automation</h5>
+                    <div class="tech-icon">&#128451;</div>
+                    <h3 class="tech-title" data-i18n="tech.databases.title">Databases</h3>
                     <ul class="tech-list">
-                        <li>
-                            <img src="assets/img/ansible.png" alt="Ansible">
-                            Ansible
-                        </li>
-                        <li>
-                            <img src="assets/img/linux.png" alt="Linux">
-                            Linux
-                        </li>
-                        <li data-i18n-html="tech.devops.bash">
-                            <img src="assets/img/bash.png" alt="Bash">Bash Scripting
-                        </li>
+                        <li><img src="assets/img/postgre.png" alt="">PostgreSQL</li>
+                        <li><img src="assets/img/mysql.png" alt="">MySQL</li>
+                        <li><i class="bi bi-server" aria-hidden="true"></i>MariaDB</li>
+                        <li><i class="bi bi-lightning-charge" aria-hidden="true"></i>Redis</li>
                     </ul>
                 </div>
+
                 <div class="tech-card">
-                    <div class="tech-icon">&#128274;</div>
-                    <h5 class="tech-title" data-i18n="tech.security.title">Cybersecurity</h5>
+                    <div class="tech-icon">&#127912;</div>
+                    <h3 class="tech-title" data-i18n="tech.frontend.title">Frontend</h3>
                     <ul class="tech-list">
-                        <li>
-                            <img src="assets/img/burpsuite.png" alt="BurpSuite">
-                            Burp Suite
-                        </li>
-                        <li>
-                            <img src="assets/img/sqlmap.png" alt="SQLMap">
-                            SQLMap
-                        </li>
+                        <li><i class="bi bi-layers" aria-hidden="true"></i>Next.js</li>
+                        <li><i class="bi bi-filetype-jsx" aria-hidden="true"></i>React</li>
+                        <li><i class="bi bi-filetype-tsx" aria-hidden="true"></i>TypeScript</li>
+                        <li><i class="bi bi-wind" aria-hidden="true"></i>Tailwind CSS</li>
                     </ul>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label" data-i18n="projects.label">Projects</span>
+                <h2 class="section-title" data-i18n-html="projects.title">Featured <span class="text-gradient">Projects</span></h2>
+            </div>
+
+            <div class="projects-grid">
+                <article class="tech-card project-card">
+                    <div class="tech-icon">&#127963;</div>
+                    <h3 class="tech-title">Compras Transparentes</h3>
+                    <p class="project-text" data-i18n="projects.compras.text">Open source dashboard of Chilean public procurement built on the Mercado Público API.</p>
+                    <p class="project-stack">Next.js · TypeScript · PostgreSQL · Drizzle · Vercel</p>
+                    <a href="https://github.com/josefuentes54/compras-transparentes-cl" class="btn-outline-custom project-link" target="_blank" rel="noopener noreferrer" data-i18n-html="projects.viewCode">
+                        <i class="bi bi-github me-2" aria-hidden="true"></i>View on GitHub
+                    </a>
+                </article>
+
+                <article class="tech-card project-card">
+                    <div class="tech-icon">&#128172;</div>
+                    <h3 class="tech-title">AURA</h3>
+                    <p class="project-text" data-i18n="projects.aura.text">Personal assistant built with the Claude API and a WhatsApp bot (Twilio) that chooses between Claude Haiku and Claude Sonnet based on cost and speed.</p>
+                    <p class="project-stack">Next.js · PostgreSQL · Prisma · Vercel</p>
+                    <p class="project-note" data-i18n-html="projects.demo">
+                        <i class="bi bi-lock me-2" aria-hidden="true"></i>Demo available on request
+                    </p>
+                </article>
+
+                <article class="tech-card project-card">
+                    <div class="tech-icon">&#129504;</div>
+                    <h3 class="tech-title" data-i18n="projects.rag.title">RAG Agent in n8n</h3>
+                    <p class="project-text" data-i18n="projects.rag.text">Conversational agent with RAG and embeddings, memory in MySQL, deployed on Railway with Telegram as the interface.</p>
+                    <p class="project-stack">n8n · MySQL · Railway · Telegram</p>
+                    <p class="project-note" data-i18n-html="projects.demo">
+                        <i class="bi bi-lock me-2" aria-hidden="true"></i>Demo available on request
+                    </p>
+                </article>
+
+                <article class="tech-card project-card">
+                    <div class="tech-icon">&#128225;</div>
+                    <h3 class="tech-title" data-i18n="projects.nqs.title">Observability at NQS</h3>
+                    <p class="project-text" data-i18n="projects.nqs.text">Automated inventory and discovery in Zabbix 7 at a scale of ~40,000 hosts, and root-cause analysis over the network topology in Neo4j.</p>
+                    <p class="project-stack">Zabbix 7 · Neo4j</p>
+                </article>
             </div>
         </div>
     </section>
@@ -260,42 +264,48 @@
                 </p>
             </div>
 
-            <div class="badges-grid">
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="c576890a-0257-42f3-981f-bcc192832ecb"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="f70cb7b0-3f2f-46c3-ae5b-681e7d0f8f79"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="9ee06764-d625-4ae7-ab04-c3fb55465f58"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="c06a0fe3-2ebf-40f1-9cf5-e8df3b01c4d4"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="e71c6d91-8bf0-49ba-9a61-49b9942c0a8f"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="eab8505c-79cf-4952-bba3-0aa33693b1f2"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
-                <div class="badge-card">
-                    <div data-iframe-width="150" data-iframe-height="270"
-                        data-share-badge-id="6f92971a-9ac0-4296-891c-b85e3008673d"
-                        data-share-badge-host="https://www.credly.com"></div>
-                </div>
+            <div class="certs-grid">
+                <article class="tech-card cert-card">
+                    <i class="bi bi-patch-check-fill cert-icon" aria-hidden="true"></i>
+                    <h3 class="cert-title">Zabbix 7.0 Certified Specialist</h3>
+                    <p class="cert-meta">Zabbix · 2025</p>
+                </article>
+
+                <article class="tech-card cert-card">
+                    <i class="bi bi-patch-check-fill cert-icon" aria-hidden="true"></i>
+                    <h3 class="cert-title">Python Essentials 2</h3>
+                    <p class="cert-meta">Cisco · 2023</p>
+                    <a href="https://www.credly.com/badges/eab8505c-79cf-4952-bba3-0aa33693b1f2" class="cert-link" target="_blank" rel="noopener noreferrer" data-i18n-html="certifications.verify">
+                        Verify<i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="tech-card cert-card">
+                    <i class="bi bi-patch-check-fill cert-icon" aria-hidden="true"></i>
+                    <h3 class="cert-title" data-i18n="certifications.dataScience">Introduction to Data Science</h3>
+                    <p class="cert-meta">Cisco · 2023</p>
+                </article>
+
+                <article class="tech-card cert-card">
+                    <i class="bi bi-patch-check-fill cert-icon" aria-hidden="true"></i>
+                    <h3 class="cert-title">Cybersecurity Essentials</h3>
+                    <p class="cert-meta">Cisco · 2022</p>
+                </article>
+
+                <article class="tech-card cert-card">
+                    <i class="bi bi-patch-check-fill cert-icon" aria-hidden="true"></i>
+                    <h3 class="cert-title">Bootcamp Full Stack Java Trainee</h3>
+                    <p class="cert-meta">Talento Digital para Chile · 2023</p>
+                    <a href="https://www.acreditta.com/credential/569a12dc-a64d-46fb-b7f5-be8dc0ab7dfd" class="cert-link" target="_blank" rel="noopener noreferrer" data-i18n-html="certifications.verify">
+                        Verify<i class="bi bi-box-arrow-up-right ms-2" aria-hidden="true"></i>
+                    </a>
+                </article>
+
+                <article class="tech-card cert-card">
+                    <i class="bi bi-patch-check-fill cert-icon" aria-hidden="true"></i>
+                    <h3 class="cert-title" data-i18n="certifications.genAi">Career Essentials in Generative AI</h3>
+                    <p class="cert-meta" data-i18n="certifications.genAiIssuer">Microsoft and LinkedIn · 2025</p>
+                </article>
             </div>
         </div>
     </section>
@@ -371,15 +381,13 @@
                 </a>
             </div>
 
-            <p class="mb-2" data-i18n="footer.copy">&copy; 2025 Jose Ignacio Fuentes. All rights reserved.</p>
+            <p class="mb-2" data-i18n="footer.copy">&copy; 2026 Jose Ignacio Fuentes. All rights reserved.</p>
             <p data-i18n-html="footer.made">Made with <i class="bi bi-heart-fill"></i> and lots of coffee</p>
         </div>
     </footer>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- Credly Badges -->
-    <script src="https://cdn.credly.com/assets/utilities/embed.js"></script>
 
     <!-- Custom JS -->
     <script src="assets/js/main.js"></script>
